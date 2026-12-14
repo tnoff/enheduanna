@@ -75,8 +75,9 @@ jobs:
     name: Spellcheck
     needs: metadata
     if: needs.metadata.outputs.only != 'true'
-    uses: tnoff/github-workflows/.github/workflows/spellcheck.yml@adea087c43d56fd13d5b1abf2d5f2ba3e695784d  # spellcheck-v1.0.0
+    uses: tnoff/github-workflows/.github/workflows/spellcheck.yml@dce9b8ab971eefb58e7894d85180d76ffe684393  # spellcheck-v1.1.0
     with:
+      container_image: iad.ocir.io/tnoff/ci-base-images:spellcheck
       name: Markdown
 
   # extra_apt is deliberately empty. The GitLab job ran on ci-base-images,
