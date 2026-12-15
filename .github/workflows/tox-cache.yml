@@ -36,6 +36,6 @@ jobs:
   tox-cache:
     name: Tox cache warm-up
     # Same pin and inputs as scheduled.yml's tox-cache job; keep them in step.
-    uses: tnoff/github-workflows/.github/workflows/tox.yml@0187ea90447a0943dd20b0ea0483b20c3878e76b  # tox-v1.1.1
+    uses: tnoff/github-workflows/.github/workflows/tox.yml@41ceafce4ffb44ac9d536e9fbfb581bb75fa18b4  # tox-v1.2.1
     with:
       warm_only: true
