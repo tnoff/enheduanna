@@ -77,7 +77,7 @@ The version lives in the `VERSION` file (one line, semver, no `v` prefix). Mergi
 `[skip ci]` so it starts no second run, tags it, creates the GitHub release and asks fleet-mirror to mirror the
 repo. Every push to `main` is mirrored; a push that does not change `VERSION` does nothing else, so a fragment merged
 without a bump waits in `changelog.d/` for the next one. The docs are published in a second job when `docs/`,
-`mkdocs.yml` or `catalog-info.yaml` changed. The steps
+`mkdocs.yml`, `catalog-info.yaml` or the root `README.md` (symlinked into `docs/`) changed. The steps
 are composite actions from `tnoff/github-workflows`. Renovate PRs from `renovate/dev-*` branches get their bump
 and changelog entry automatically. No image or package is published.
 
